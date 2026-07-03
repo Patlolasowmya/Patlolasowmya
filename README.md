@@ -1,16 +1,12 @@
-## Hi there 👋
+# 👋 Hi, I’m Sowmya
+* 🎓 Final-Year B.Tech Student (Information Technology)
+* 🌱 Currently improving Java, DSA, and Problem Solving
+* 📚 Learning Data Structures & Algorithms, SQL, DBMS, OS, and Computer Networks
 
-<!--
-**Patlolasowmya/Patlolasowmya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🛠️ Skills
+* Languages: Java, Python, SQL
+* Core CS: Data Structures & Algorithms, OOP, DBMS, Operating Systems, Computer Networks
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projects
+* Driver Drowsiness & Alcohol Detection System
+* Skin Analysis For Vitamin Deficiency Detection using Deep Learning
